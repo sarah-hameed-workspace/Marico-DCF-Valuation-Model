@@ -1,9 +1,12 @@
-# Marico-DCF-Valuation-Model
-Integrated 3-Statement Financial Model &amp; Unlevered DCF Valuation of Marico Limited (NSE: MARICO | FY22A-FY31E, Ind AS)
-
 # Marico Limited (NSE: MARICO) | 3-Statement Financial Model & DCF Valuation
 
 An institutional-grade, fully integrated 3-statement financial model and unlevered Discounted Cash Flow (DCF) valuation of **Marico Limited (NSE: MARICO | BSE: 531642)** prepared on a Consolidated Ind AS basis (`INR Crore`).
+
+### Quick Access
+
+📊 [View / Download Excel Model](Marico%20Limited%20-%20Integrated%203%20Statement%20and%20DCF.xlsx)
+
+📄 [View Complete PDF Model](Marico%20Limited%20-Integrated%203-Statement%20%26%20DCF%20Model.pdf)
 
 * **Valuation Date:** 6 May 2026 (first full NSE trading day post-FY26 audited results release on 5 May 2026)
 * **Balance Sheet Cutoff:** 31 March 2026
@@ -14,12 +17,10 @@ An institutional-grade, fully integrated 3-statement financial model and unlever
 
 ## Repository Contents
 
-| File | Description | Best Viewed On |
+| Resource | Description | Access |
 | :--- | :--- | :--- |
-| `Marico_Limited_3Statement_DCF_Model.xlsx` | Dynamic 9-tab Excel model with scenario toggle (Bear/Base/Bull), zero-variance checks, and 2D sensitivity tables | Excel (Desktop) |
-| `Marico_Limited_3Statement_DCF_Model.pdf` | Complete, unabridged 9-tab PDF export formatted in a vertical layout for easy reading on both mobile and desktop | Mobile & Desktop |
-
----
+| **Integrated 3-Statement & DCF Model** | Dynamic 9-tab Excel workbook featuring Bear/Base/Bull scenarios, integrated financial statements, valuation analysis and sensitivity tables. | [View / Download Excel](Marico%20Limited%20-%20Integrated%203%20Statement%20and%20DCF.xlsx) |
+| **Complete Model PDF** | Full 9-tab PDF export of the financial model, formatted for desktop and mobile viewing. | [View PDF](Marico%20Limited%20-Integrated%203-Statement%20%26%20DCF%20Model.pdf) |
 
 ## Executive Valuation Summary (Base Case)
 
@@ -82,4 +83,4 @@ An institutional-grade, fully integrated 3-statement financial model and unlever
 * Prof. Aswath Damodaran Country Risk Premium & ERP Dataset (January 2026)
 
 *Disclaimer: This financial model is built strictly for educational and equity research portfolio purposes and does not constitute investment advice.*
-```[cite: 34, 39, 46, 47]
+
